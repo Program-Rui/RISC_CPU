@@ -2,6 +2,9 @@
 
 ## 01_Multi-Cycle 16-bit RISC CPU
 
+<p align="center">
+  <img src="images/01_datapath.png" width="800">
+</p>
 - **Architecture:** Multi-cycle
 - **ISA:**  Custom Instruction Set
 - **Data Width:** 16-bit
