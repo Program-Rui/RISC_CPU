@@ -12,6 +12,6 @@
 - **Memory Architecture:** Von Neumann
 - **Register File:** 8 × 16-bit
 - **Memory:** 256 × 16-bit
-- **Hardware Utilization:** 197 FFs, 337 Logic LUTs, 64 Memory LUTs
+- **Hardware Utilization:** 197 FFs, 337 Logic LUTs, 64 Memory LUTs (Xilinx ISE 14.7)
 
 ---
