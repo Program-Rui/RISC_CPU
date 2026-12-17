@@ -13,6 +13,5 @@
 - **Memory:** 256 × 16-bit (Von Neumann)
 - **Hardware Utilization:** 197 FFs, 264 Logic LUTs, 64 Memory LUTs (Xilinx ISE 14.7)
 
----
 
-## 02_Five-Stage Pipeline 32-bit RISC-V CPU
+## 02_Five-Stage Pipeline 32-bit Pipelined CPU
