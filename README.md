@@ -7,7 +7,7 @@
 </p>
 
 - **Architecture:** Multi-cycle
-- **ISA:** Custom Instruction Set
+- **ISA:** Custom 16-bit Instruction Set
 - **Data Width:** 16-bit
 - **Register File:** 8 × 16-bit
 - **Memory:** 256 × 16-bit (Von Neumann)
